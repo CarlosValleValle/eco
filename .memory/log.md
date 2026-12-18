@@ -10,3 +10,6 @@ Estructura adaptada del vault Personal KPM. Contenido inicial sacado del código
 
 ## [2026-12-18] normalizacion | docs/ pasa a ser la wiki
 Añadidos Conceptos/, Entidades/ y Fuentes en docs/; actualizadas las reglas en AGENTS.md y el índice.
+
+## [2026-12-18] normalizacion | Licencia
+Añadidos LICENSE y el ADR de la licencia.

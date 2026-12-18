@@ -29,9 +29,11 @@ Ver [[backlogs/backlogs]].
 ## Decisiones
 - [[adr/Sintetizar la voz en local con Piper]] — aceptada
 - [[adr/No versionar las voces en git]] — aceptada
+- [[adr/Licenciar con PolyForm Noncommercial]] — aceptada
 
 ## Bitácora
 ### 2026-12-18
+Repo público, historial reescrito con correo noreply y licencia PolyForm Noncommercial.
 La wiki vive en `docs/`: añadidos conceptos y entidades.
 ### 2026-12-17
 Creada la wiki `.memory/`.

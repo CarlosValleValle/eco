@@ -30,3 +30,7 @@ Opcionales: `ca_ES-upc_ona-medium` (catalán) y `pt_PT-tugão-medium` (portugué
 
 - **Alt+S**: lee la selección; si ya está leyendo, para.
 - **Alt+Q**: sale.
+
+## Licencia
+
+[PolyForm Noncommercial 1.0.0](LICENSE): uso personal y no comercial. El uso comercial no está permitido.
