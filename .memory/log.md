@@ -13,3 +13,6 @@ Añadidos Conceptos/, Entidades/ y Fuentes en docs/; actualizadas las reglas en 
 
 ## [2026-12-18] normalizacion | Licencia
 Añadidos LICENSE y el ADR de la licencia.
+
+## [2026-12-18] normalizacion | Cambio de licencia
+La licencia pasa de PolyForm Noncommercial a GPL-3.0 por compatibilidad con piper-tts.

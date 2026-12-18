@@ -33,4 +33,4 @@ Opcionales: `ca_ES-upc_ona-medium` (catalán) y `pt_PT-tugão-medium` (portugué
 
 ## Licencia
 
-[PolyForm Noncommercial 1.0.0](LICENSE): uso personal y no comercial. El uso comercial no está permitido.
+[GPL-3.0](LICENSE). Usa `piper-tts`, que también es GPL-3.0.

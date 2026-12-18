@@ -1,11 +1,11 @@
 ---
 type: decision
-status: aceptada
+status: sustituida
 fecha: 2026-12-18
 description: El repo se publica con PolyForm Noncommercial 1.0.0: uso personal sí, comercial no.
 aliases: [licencia]
 sustituye:
-sustituida_por:
+sustituida_por: "[[adr/Licenciar con GPL-3.0]]"
 updated: 2026-12-18
 ---
 
