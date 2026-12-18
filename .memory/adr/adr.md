@@ -1,0 +1,9 @@
+---
+type: index
+description: Decisiones técnicas de eco.
+aliases: []
+updated: 2026-12-17
+---
+
+- [[adr/Sintetizar la voz en local con Piper]] — aceptada
+- [[adr/No versionar las voces en git]] — aceptada
